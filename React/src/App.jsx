@@ -1,39 +1,7 @@
-function StudentCard(){
-  return(
-  <>
-  <p>név: Fa Somat</p>
-  <p>szakma: Favágó</p>
-  <p>Kedvenc nyelv:Magyar</p>
-  <p>Hobbi: Semmi</p>
-  </>
-  )
-}
+import {Header} from '../src/components/Header'
+import {Footer} from '../src/components/Footer'
+import {StudentList} from '../src/components/StudentList'
 
-function Header(){
-  return(
-      <>
-  <header><h1>hedör</h1></header>
-  </>
-
-  )
-}
-function Footer(){
-  return(
-    <>
-    <footer><h3>futer</h3></footer>
-    </>
-  )
-}
-
-function StudentList(){
-  return(
-    <>
-    <StudentCard/>
-    <StudentCard/>
-    <StudentCard/>
-    </>
-  )
-}
 
 export default function App(){
   return(
