@@ -1,0 +1,41 @@
+
+.containerOuter {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 16px;
+}
+.container{
+    background-color: aqua;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+.container2{
+    background-color: aqua;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+.footer{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: aqua;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  color: black;
+  border-top: 1px solid black;
+}
+body{
+  background-color: papayawhip;
+
+}
+.header{
+  color: black;
+  text-align: center;
+  padding-bottom: 30px;
+  border-bottom: 1px solid black;
+  
+}
