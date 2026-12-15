@@ -2,6 +2,7 @@ import {StudentCard} from './components/StudentCard'
 import {Footer} from './components/Footer'
 import {Header} from './components/Header'
 import {CourseCard} from './components/CourseCard'
+import Teacher from './components/Teacher'
 import './App.css'
 
 export default function App() {
@@ -23,6 +24,8 @@ export default function App() {
           <StudentCard name="John Doe" schoolClass="10A" favouriteLanguage="JavaScript" githubName="johndoe" />
         </div>
       </div>
+
+      <Teacher  Teacher name="Foki Zoltán" city="Baja" />
       <h1>Tanfolyamok</h1>
       <div className='containerOuter'>
         <div className='container2'>
