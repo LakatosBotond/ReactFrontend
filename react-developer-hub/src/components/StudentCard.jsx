@@ -6,7 +6,7 @@ import { SkillBadge } from './SkillBadge'
 export function StudentCard({name, className, age, image, github, skills, active}) {
   return (
     <>
-    <div>
+    <div className='containerMain'>
       <img src={image} alt={image} />
       <p>name: {name}</p>
       <p>className: {className}</p>
@@ -15,7 +15,7 @@ export function StudentCard({name, className, age, image, github, skills, active
       {active ? <p>aktiv tanulo</p> : <p> inaktiv tanulo</p>}
       {github != "" ? <p><a href="https://github.com/{github}">https://github.com/{github}</a> </p>  : <p>A tanulonak nincs githubja</p>}
       <p>ismert technologiak száma: {skills.length}</p>
-      
+
     </div>
     </> 
   )
