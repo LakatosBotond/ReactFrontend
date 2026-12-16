@@ -4,7 +4,7 @@ import { Footer } from './components/footer'
 import { ProjectCard } from './components/ProjectCard'
 import { ProjectList } from './components/ProjectList'
 import { SkillBadge } from './components/SkillBadge'
-import { Statistics } from './components/statistics'
+import { Statistics } from './components/Statistics'
 import { StudentCard } from './components/StudentCard'
 import { StudentList } from './components/StudentList'
 
@@ -15,9 +15,12 @@ export default function App() {
      <Navigation></Navigation> 
     <Header/>
     <main>
-      <section>
-        <article> </article>
-      </section>
+      <div class='first'>
+        
+      </div>
+      <StudentList/>
+      <Statistics/>
+      <ProjectCard/>
     </main>
     <Footer/>
     </>

@@ -1,16 +1,36 @@
-# React + Vite
+10.:
+Vizsgáld meg a hibás megoldást:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+let counter = 0;
 
-Currently, two official plugins are available:
+function StudentCard({ name }) {
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+counter++;
 
-## React Compiler
+return <div><h2>{name}</h2><p>Sorszám: {counter}</p></div>;
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+}
 
-## Expanding the ESLint configuration
+VÁLASZ:
+Renderelés után megváltoztatja a változót, és ujrarendereléskor a counterhez hozzáad egyet
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+átalakitás:
+
+function StudentCard({ name, counter }) {
+
+return <div><h2>{name}</h2><p>Sorszám: {counter}</p></div>;
+
+}
+
+length filter és map metódusok nem változtatják az eredeti tömböt csak kiolvassák és
+megjelenitik az adatokat.
+
+
+
+11:
+gyökérkomponens: App
+ki listázza a tanulókat: StudentList
+egy tanulót megjelenít: StudentCard
+Skillbadge miert kell: Önálló, ismétlödő eem, egy helyen módositható és kártya átláthatóbb miatta
+ujrahasznosithato: StudentCard, ProjectCard, SkillBadge,Header, Navigation, Footer
+propok útja: Student.js -> app -> studentlist -> studentCard -> SkillBadge
